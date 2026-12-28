@@ -1,7 +1,8 @@
-from fask import Flask
-app=Flask(_name_)
+from fask import flask
+
+app = Flask(_name_)
 @app.route('/')
-def home():
+def home:
 return "Welcome to Cloud Computing"
-if__name__=='__main__':
+if_name_=='_main_':
 app.run(host='0.0.0.0',port=5000)
